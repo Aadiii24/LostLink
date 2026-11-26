@@ -7,7 +7,7 @@ function LostItems() {
 
   useEffect(() => {
     axios
-      .get("http://localhost:5000/api/items")
+      .get("https://lostlink-backend-7yfh.onrender.com/api/items")
       .then((response) => {
         setItems(response.data);
         setLoading(false);
